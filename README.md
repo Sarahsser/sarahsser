@@ -30,15 +30,13 @@ I love exploring new tools, understanding low-level systems, and learning how to
 
 ## 📂 Featured Academic Projects (Check them out below!)
 
-* 📱 **Mobile Diabetes Management App (L3 PFE):** A collaborative mobile & backend application designed for daily blood sugar management and interactive doctor-patient tracking. *(Flutter, Dart, Python, Flask, MySQL, APIs)*
-* 🔒 **Secure Student Document Request System:** A web portal built with role-based access management, secure transactions, and automated styling. *(PHP, JavaScript, AJAX, SQL, PHPMailer)*
-* 🚗 **Vehicle Rental Management Tool:** A functional desktop application managing inventory, client records, and data streaming. *(Java Swing, JDBC, SQL)*
+* 📱 **Mobile Diabetes Management App (L3 PFE):** A collaborative mobile & backend application designed for daily blood sugar management and interactive doctor-patient tracking.
+* 🔒 **Secure Student Document Request System:** A web portal built with role-based access management, secure transactions, and automated styling. 
+* 🚗 **Vehicle Rental Management Tool:** A functional desktop application managing inventory, client records, and data streaming.
 
 ---
 
 ## ⚡ Fun Facts
-- 🥊 I practice **Kickboxing** and **Weightlifting** to keep my mind sharp and stay resilient.
-- ♟️ Love analytical challenges? Catch me playing **Chess** or **Scrabble**.
 - 🗺️ I speak **Arabic**, **French**, and **English** fluently, and I'm currently picking up **Spanish**, **Turkish** and **Japenese**!
 - 🎨 I love **Fashion Design** and expressing myself creatively through designing and styling my own outfits!
 
