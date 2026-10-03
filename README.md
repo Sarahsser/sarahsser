@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Sarah Serine
 
-I am a **Master 1 Software Engineering student** at **USTHB** with a strong foundation in building secure, reliable systems. 
+I am a **Master 2 Software Engineering student** at **USTHB** with a strong foundation in building secure, reliable systems. 
 Currently, I am expanding my skills as a developer with a core ultimate focus on specializing in **Cybersecurity**. 
 
 I love exploring new tools, understanding low-level systems, and learning how to protect data and infrastructure. 
